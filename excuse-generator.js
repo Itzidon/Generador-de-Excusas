@@ -1,4 +1,4 @@
-let who = ["Mi perro", "Mi abuela", "El cartero", "Un alien"];
+let who = ["El perro", "Mi abuela", "El cartero", "Un alien"];
 let action = ["se comió", "rompió", "escondió", "tiró"];
 let what = ["mi tarea", "mi móvil", "las llaves", "el ordenador"];
 let when = ["hoy", "ayer", "esta mañana", "anoche"];
